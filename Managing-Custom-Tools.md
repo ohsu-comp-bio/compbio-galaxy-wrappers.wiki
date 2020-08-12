@@ -51,7 +51,7 @@ shed_username: "creason"
 sheds:
   galaxy2shed:
     key: "rAndOMaPIkEy123"
-    url: "http://galaxy2.ohsu.edu/toolshed/"
+    url: "https://galaxy.ohsu.edu/toolshed/"
 ```
 Create `.shed.yml` file:
 ```
